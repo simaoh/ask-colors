@@ -1,0 +1,19 @@
+# Python virtual environments
+color_app_env/
+color_app_env311/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Python version file
+.python-version
+
+# Optional: Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS-specific files (macOS/Windows)
+.DS_Store
+Thumbs.db
